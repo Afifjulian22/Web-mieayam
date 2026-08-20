@@ -1,0 +1,117 @@
+.warna1 {
+        background-color: #ba0a0a;
+    }
+
+    .warna2 {
+        background-color: #ba0a0a;
+    }
+
+    .warna3 {
+        background-color: #ff5e00;
+    }
+
+    .warna4 {
+        background-color: #f38b8b;
+    }
+    
+
+    .banner {
+        height: 80vh;
+        background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../img/download.jpg');
+        background-size: cover;
+        background-position: center;
+    }
+
+    .highlighted-kategori {
+        height: 250px;
+    }
+
+    .kategori-makanan {
+        background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../img/makanan.png');
+        background-size: cover;
+        background-position: center;
+    }
+
+    .kategori-minuman {
+        background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../img/jusenak.jpg');
+        background-size: cover;
+        background-position: center;
+    }
+
+    .kategori-camilan {
+        background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../img/camilan.jpeg');
+        background-size: cover;
+        background-position: center;
+    }
+    
+    .no-decoration {
+        text-decoration: none;
+        color: white;
+    }
+
+    .no-decoration:hover {
+        color: #ADEED9;
+
+    }
+
+    .text-harga {
+        font-size: 20px;
+        color: #f31212;
+    }
+
+    .image-box {
+        height: 250px;
+    }
+
+    .image-box img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .content-subscribe {
+        background-color: rgba(0, 0, 0, 0.7);
+    }
+
+    .contact {
+        padding: 8rem 7% 1.4rem;
+    }
+
+
+    .contact h2 {
+        text-align: center;
+        font-size: 2.6rem;
+        margin-bottom: 1rem;
+    }
+
+    .contact h2 span {
+        color: var(--primary);
+    }
+
+    .contact .row {
+        display: flex;
+        margin-top: 2rem;
+        background-color: #222;
+        flex-wrap: wrap;
+    }
+
+    .contact.row .map {
+        flex: 1 1 45rem;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .banner2 {
+        height: 50vh;
+        background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../img/download.jpg');
+        background-size: cover;
+        background-position: 50% 35%;
+    }
+
+    .produk-terkait-image {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        object-position: center;
+    }

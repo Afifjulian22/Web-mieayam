@@ -1,0 +1,58 @@
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+/* Fallback umum saat aktif (bila tidak ada spesifik) */
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0) scale(1) translateX(0);
+}
+
+/* ----- Fade Up ----- */
+.reveal.fade-up { transform: translateY(40px); }
+.reveal.fade-up.active { opacity: 1; transform: translateY(0); }
+
+/* ----- Fade Left ----- */
+.reveal.fade-left { transform: translateX(-40px); }
+.reveal.fade-left.active { opacity: 1; transform: translateX(0); }
+
+/* ----- Fade Right ----- */
+.reveal.fade-right { transform: translateX(40px); }
+.reveal.fade-right.active { opacity: 1; transform: translateX(0); }
+
+/* ----- Zoom In ----- */
+.reveal.zoom-in { transform: scale(0.85); }
+.reveal.zoom-in.active { opacity: 1; transform: scale(1); }
+
+/* ----- Zoom Out ----- */
+.reveal.zoom-out { transform: scale(1.15); }
+.reveal.zoom-out.active { opacity: 1; transform: scale(1); }
+
+/* ----- Slide Up (no fade) ----- */
+.reveal.slide-up { transform: translateY(40px); opacity: 1; }
+.reveal.slide-up.active { transform: translateY(0); }
+
+/* ----- Slide Left (no fade) ----- */
+.reveal.slide-left { transform: translateX(-40px); opacity: 1; }
+.reveal.slide-left.active { transform: translateX(0); }
+
+/* ----- Slide Right (no fade) ----- */
+.reveal.slide-right { transform: translateX(40px); opacity: 1; }
+.reveal.slide-right.active { transform: translateX(0); }
+
+/* ----- Optional Delays ----- */
+.delay-1 { transition-delay: 0.15s; }
+.delay-2 { transition-delay: 0.30s; }
+.delay-3 { transition-delay: 0.45s; }
+.delay-4 { transition-delay: 0.60s; }
+
+/* Small helper to ensure smoothness on mobile */
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .reveal * {
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}

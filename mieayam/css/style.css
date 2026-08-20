@@ -1,0 +1,254 @@
+.warna1 {
+    background-color: #ba0a0a;
+}
+
+.warna2 {
+    background-color: #ba0a0a;
+    border-color: #ba0a0a;
+}
+
+.warna2:hover {
+    background-color: #a00909; 
+    border-color: #a00909;
+    color: #fff;
+}
+
+.warna3 {
+    background-color: #ff5e00;
+}
+
+.warna4 {
+    background-color: #f38b8b;
+}
+
+
+.banner {
+    height: 80vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../img/download.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.banner h1,
+.banner2 h1 {
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.story p {
+    font-size: 1.05rem;
+    line-height: 1.9;
+    color: #444;
+}
+
+.text-harga {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+
+.highlighted-kategori {
+    height: 250px;
+}
+
+.kategori-makanan {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../img/makanan.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.kategori-minuman {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../img/jusenak.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.kategori-camilan {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../img/camilan.jpeg');
+    background-size: cover;
+    background-position: center;
+}
+
+.no-decoration {
+    text-decoration: none;
+    color: white;
+}
+
+.no-decoration:hover {
+    color: #ADEED9;
+
+}
+
+.text-harga {
+    font-size: 20px;
+    color: #f31212;
+}
+
+.col-lg-6 {
+    overflow-wrap: break-word;
+}
+
+
+.image-box {
+    height: 250px;
+}
+
+.image-box img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.content-subscribe {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.contact {
+    padding: 8rem 7% 1.4rem;
+}
+
+
+.contact h2 {
+    text-align: center;
+    font-size: 2.6rem;
+    margin-bottom: 1rem;
+}
+
+.contact h2 span {
+    color: var(--primary);
+}
+
+.contact .row {
+    display: flex;
+    margin-top: 2rem;
+    background-color: #222;
+    flex-wrap: wrap;
+}
+
+.contact.row .map {
+    flex: 1 1 45rem;
+    width: 100%;
+    object-fit: cover;
+}
+
+.banner2 {
+    height: 50vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../img/download.jpg');
+    background-size: cover;
+    background-position: 50% 35%;
+}
+
+.card {
+    height: 100%;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-body .btn {
+    margin-top: auto; 
+}
+
+
+.image-box {
+    height: 250px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-box a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.image-box img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+
+.foto-produk-wrapper {
+    width: 100%;
+    max-height: 420px;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.foto-produk-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;     
+    object-position: center;
+    display: block;
+}
+
+.produk-terkait-image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto; 
+}
+
+@media (max-width: 576px) {
+    .produk-item {
+        margin-bottom: 0.75rem;
+    }
+}
+
+
+
+* {
+    font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: 2.8rem;
+}
+
+h2 {
+    font-size: 2.2rem;
+}
+
+h3 {
+    font-size: 1.6rem;
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #333;
+}
+
+small {
+    font-size: 0.85rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+.btn {
+    font-weight: 500;
+    letter-spacing: 0.3px;
+}
